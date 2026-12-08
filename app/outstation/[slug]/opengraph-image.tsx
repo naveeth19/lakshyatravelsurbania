@@ -86,7 +86,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
               borderRadius: 999,
             }}
           >
-            Call 80880 58825
+            Call 81478 74708
           </div>
           <div style={{ display: 'flex', fontSize: 20, color: '#7A939D' }}>
             forceurbaniahireinbengaluru.com

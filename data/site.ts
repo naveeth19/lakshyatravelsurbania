@@ -3,14 +3,14 @@ export const site = {
   shortName: 'Urbania Hire',
   city: 'Bengaluru',
   url: 'https://forceurbaniahireinbengaluru.com',
-  phone: '+918088058825',
-  phoneDisplay: '80880 58825',
-  phoneDisplayFull: '+91 80880 58825',
-  whatsapp: '918088058825',
+  phone: '+918147874708',
+  phoneDisplay: '81478 74708',
+  phoneDisplayFull: '+91 81478 74708',
+  whatsapp: '918147874708',
   /** Placeholders — awaiting client confirmation. See PLACEHOLDERS.md */
-  legalName: '[Legal business name]',
-  gstin: '[XXXXXXXXXXXXXXX]',
-  address: '[Office address]',
+  legalName: 'Gurusiddappa Santhosh, trading as Lakshya Tours and Travels',
+  gstin: '29BENPS9200J1ZW',
+  address: 'Ground Floor, No 569, 3rd Cross, 15th Main, 4th Block, Koramangala',
   cancellationPolicy: '[Cancellation policy]',
   priceRange: '₹6,500–₹12,500',
 
@@ -30,7 +30,7 @@ export const site = {
   /** Reviews section + rating pill. Needs data/reviews.ts filled in. */
   showReviews: false,
   /** Legal name, GSTIN and office address in the footer and policies. */
-  showLegalDetails: false,
+  showLegalDetails: true,
 } as const;
 
 export const telHref = `tel:${site.phone}`;

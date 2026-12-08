@@ -72,7 +72,7 @@ export const companyFaqs: Faq[] = [
   },
   {
     q: 'How do I get a quote?',
-    a: 'Call or WhatsApp 80880 58825, or send the enquiry form on this site. We reply with a fixed, all-in fare rather than a range, usually within a few minutes.',
+    a: 'Call or WhatsApp 81478 74708, or send the enquiry form on this site. We reply with a fixed, all-in fare rather than a range, usually within a few minutes.',
   },
   {
     q: 'Do you give a GST invoice?',

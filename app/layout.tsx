@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: '%s | Urbania Hire',
   },
   description:
-    'Hire a Luxury Maharaja or Premium Force Urbania in Bengaluru with an experienced driver. 9 to 16 seats, rates published upfront, 24/7. Call 80880 58825.',
+    'Hire a Luxury Maharaja or Premium Force Urbania in Bengaluru with an experienced driver. 9 to 16 seats, rates published upfront, 24/7. Call 81478 74708.',
   applicationName: site.name,
   alternates: { canonical: '/' },
   openGraph: {
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     title:
       'Force Urbania on Rent in Bengaluru, 9 to 16 Seater from ₹6,500',
     description:
-      'Luxury Maharaja and Premium Force Urbanias with experienced drivers. Every rate published upfront. Call 80880 58825.',
+      'Luxury Maharaja and Premium Force Urbanias with experienced drivers. Every rate published upfront. Call 81478 74708.',
   },
   twitter: { card: 'summary_large_image' },
   robots: { index: true, follow: true },

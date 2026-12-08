@@ -88,7 +88,7 @@ export default async function OpengraphImage() {
               borderRadius: 999,
             }}
           >
-            Call 80880 58825
+            Call 81478 74708
           </div>
           <div style={{ display: 'flex', fontSize: 21, color: '#5B6670' }}>
             forceurbaniahireinbengaluru.com

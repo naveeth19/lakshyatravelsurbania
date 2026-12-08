@@ -25,7 +25,7 @@ export const landingPages: LandingPage[] = [
     sub: 'Nine to sixteen seats, an experienced driver on every trip, and every rate published on this page.',
     priceAnchor: 'from ₹6,500 / 8 hr',
     preselect: 'force-urbania-12-seater',
-    title: 'Force Urbania on Rent in Bengaluru | Call 80880 58825',
+    title: 'Force Urbania on Rent in Bengaluru | Call 81478 74708',
     trustChips: ['Only experienced drivers', 'Open 24/7'],
   },
   {
@@ -35,7 +35,7 @@ export const landingPages: LandingPage[] = [
     priceAnchor: 'from ₹8,500 / 8 hr',
     preselect: 'force-urbania-12-seater-maharaja',
     filterTier: 'Luxury Maharaja',
-    title: 'Luxury Maharaja Urbania on Rent in Bengaluru | Call 80880 58825',
+    title: 'Luxury Maharaja Urbania on Rent in Bengaluru | Call 81478 74708',
     trustChips: ['Leather recliners', 'Only experienced drivers'],
   },
   {
@@ -45,7 +45,7 @@ export const landingPages: LandingPage[] = [
     priceAnchor: '₹8,000 / 8 hr',
     preselect: 'force-urbania-16-seater-modified',
     filterSlugs: ['force-urbania-16-seater-modified'],
-    title: '16 Seater Urbania on Rent in Bengaluru from ₹8,000 | Call 80880 58825',
+    title: '16 Seater Urbania on Rent in Bengaluru from ₹8,000 | Call 81478 74708',
     trustChips: ['Seats 16 plus driver', 'Big luggage space'],
   },
   {
@@ -54,7 +54,7 @@ export const landingPages: LandingPage[] = [
     sub: 'Kempegowda International Airport runs at any hour, with the driver tracking your flight.',
     priceAnchor: 'from ₹6,500',
     preselect: 'force-urbania-10-seater',
-    title: 'Urbania for Bengaluru Airport Pickup and Drop | Call 80880 58825',
+    title: 'Urbania for Bengaluru Airport Pickup and Drop | Call 81478 74708',
     trustChips: ['4 AM runs, no problem', 'One-way drops welcome'],
   },
   {
@@ -64,7 +64,7 @@ export const landingPages: LandingPage[] = [
     priceAnchor: 'from ₹34/km',
     preselect: 'force-urbania-12-seater',
     defaultMode: 'outstation',
-    title: 'Urbania for Outstation Trips from Bengaluru from ₹34/km | Call 80880 58825',
+    title: 'Urbania for Outstation Trips from Bengaluru from ₹34/km | Call 81478 74708',
     trustChips: ['Most trusted for outstation', 'Drivers who know the ghats'],
   },
   {
@@ -74,7 +74,7 @@ export const landingPages: LandingPage[] = [
     priceAnchor: 'from ₹8,500 / 8 hr',
     preselect: 'force-urbania-12-seater-maharaja',
     filterTier: 'Luxury Maharaja',
-    title: 'Urbania on Rent for Weddings in Bengaluru | Call 80880 58825',
+    title: 'Urbania on Rent for Weddings in Bengaluru | Call 81478 74708',
     trustChips: ['Wedding favourite', 'Multiple vans available'],
   },
 ];

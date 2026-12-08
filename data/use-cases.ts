@@ -28,7 +28,7 @@ export const useCases: UseCase[] = [
     h1: 'Force Urbania on rent for weddings in Bengaluru',
     title: 'Urbania on Rent for Weddings in Bengaluru',
     description:
-      'Force Urbania hire for wedding guest transport in Bengaluru. Luxury Maharaja cabins, multiple vans, published rates. Call 80880 58825.',
+      'Force Urbania hire for wedding guest transport in Bengaluru. Luxury Maharaja cabins, multiple vans, published rates. Call 81478 74708.',
     intro:
       'Wedding transport fails in the gaps: the guests who land at midnight, the baraat that leaves forty minutes late, the elderly relatives who cannot manage a step up. A Maharaja Urbania handles all three, and booking several of them means the whole party moves together instead of trickling in.',
     points: [
@@ -67,7 +67,7 @@ export const useCases: UseCase[] = [
     h1: 'Force Urbania on rent for corporate travel in Bengaluru',
     title: 'Urbania for Corporate Travel in Bengaluru',
     description:
-      'Force Urbania hire for corporate offsites and team travel in Bengaluru. 9 to 16 seats, GST invoice, published rates. Call 80880 58825.',
+      'Force Urbania hire for corporate offsites and team travel in Bengaluru. 9 to 16 seats, GST invoice, published rates. Call 81478 74708.',
     intro:
       'Offsites, client visits and team movement between campuses all have the same problem: a group of ten to sixteen people who need to arrive at the same time, in one piece, with laptops and bags. That is precisely what this vehicle is for.',
     points: [
@@ -105,7 +105,7 @@ export const useCases: UseCase[] = [
     h1: 'Force Urbania for Bengaluru airport pickup and drop',
     title: 'Urbania for Bengaluru Airport Pickup and Drop',
     description:
-      'Force Urbania transfers to Kempegowda International Airport, Bengaluru. Group travel with luggage, any hour, published rates. Call 80880 58825.',
+      'Force Urbania transfers to Kempegowda International Airport, Bengaluru. Group travel with luggage, any hour, published rates. Call 81478 74708.',
     intro:
       'Kempegowda International Airport is a long way from most of Bengaluru — an hour from Indiranagar, closer to two from Electronic City. For a group of ten with checked bags, one Urbania is cheaper, calmer and far more predictable than three cabs booked separately.',
     points: [
@@ -219,7 +219,7 @@ export const useCases: UseCase[] = [
     h1: 'Force Urbania on rent for family trips from Bengaluru',
     title: 'Urbania on Rent for Family Trips from Bengaluru',
     description:
-      'Force Urbania hire for family holidays and day outings from Bengaluru. 9 to 16 seats, comfortable for all ages. Call 80880 58825.',
+      'Force Urbania hire for family holidays and day outings from Bengaluru. 9 to 16 seats, comfortable for all ages. Call 81478 74708.',
     intro:
       'Extended family travel is where this vehicle quietly does its best work. Grandparents, parents and children all travel together, the luggage goes in the back rather than on somebody’s lap, and nobody in the family has to spend six hours driving.',
     points: [

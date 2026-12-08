@@ -17,7 +17,7 @@ import { JsonLd, breadcrumbListSchema, faqSchema, localBusinessSchema } from '@/
 const trail = [{ href: '/', label: 'Home' }, { label: 'Contact' }];
 
 export const metadata: Metadata = {
-  title: 'Contact Us | Call 80880 58825, 24/7',
+  title: 'Contact Us | Call 81478 74708, 24/7',
   description: `Call or WhatsApp ${site.phoneDisplayFull} any hour of the day to book a Force Urbania in Bengaluru. Or send your trip details and we will call you back.`,
   alternates: { canonical: '/contact' },
 };
